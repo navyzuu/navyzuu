@@ -1,20 +1,19 @@
 #!/usr/bin/env python3
-"""Builds assets/stats.svg from the GitHub API. Needs GITHUB_TOKEN (or GH_TOKEN). Usage: python scripts/build_stats.py [login]"""
-import json, os, sys, urllib.request
+"""Builds the language bars (assets/langs-dark.svg, langs-light.svg) and fills the stats block in README.md.
+Needs GITHUB_TOKEN or GH_TOKEN. Usage: python scripts/build_stats.py [login]"""
+import json, os, re, sys, urllib.request
 from collections import Counter
 from xml.sax.saxutils import escape
+from design import THEMES, write
 
 LOGIN = sys.argv[1] if len(sys.argv) > 1 else "navyzuu"
 TOKEN = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
-OUT = os.path.join(os.path.dirname(__file__), "..", "assets", "stats.svg")
-PANEL, EDGE, TEXT, MUTED = "#121830", "#242c52", "#f2f4fb", "#a3acce"
-SERIF = "Georgia, 'Iowan Old Style', 'Times New Roman', serif"
-SANS = "'Segoe UI', system-ui, -apple-system, Roboto, sans-serif"
-COLORS = ["#5ce1ff", "#a78bfa", "#ff7a7a", "#ffb454", "#6ee7a8", "#7e88b0"]
-
 QUERY = """query($login:String!){user(login:$login){followers{totalCount}
 repositories(ownerAffiliations:OWNER,privacy:PUBLIC,isFork:false,first:100){totalCount nodes{stargazerCount primaryLanguage{name}}}
 contributionsCollection{contributionCalendar{totalContributions}}}}"""
+STEPS = [1, .72, .52, .38, .26, .16]   # languages share one hue, ranked by opacity
+START, END = "<!-- STATS:START -->", "<!-- STATS:END -->"
+NL = chr(10)
 
 
 def fetch():
@@ -32,55 +31,53 @@ def fetch():
     return data["data"]["user"]
 
 
-def build(u):
-    repos = u["repositories"]["nodes"]
-    stars = sum(r["stargazerCount"] for r in repos)
-    langs = Counter(r["primaryLanguage"]["name"] for r in repos if r["primaryLanguage"])
+def top_langs(u):
+    langs = Counter(r["primaryLanguage"]["name"] for r in u["repositories"]["nodes"] if r["primaryLanguage"])
     top = langs.most_common(5)
     rest = sum(langs.values()) - sum(c for _, c in top)
     if rest > 0:
         top.append(("Other", rest))
-    total = sum(c for _, c in top) or 1
-    nums = [
-        (u["repositories"]["totalCount"], "original repositories"),
-        (u["contributionsCollection"]["contributionCalendar"]["totalContributions"], "contributions in the last year"),
-        (stars, "total stars"),
-        (u["followers"]["totalCount"], "followers"),
-    ]
-    def lines(label):
-        a, _, b = label.partition(" ")
-        return a, b
+    return top, sum(c for _, c in top) or 1
 
-    big = "".join(
-        f'<text class="n" x="{40 + i * 150}" y="74">{n}</text>'
-        f'<text class="l" x="{40 + i * 150}" y="98">{escape(lines(label)[0])}</text>'
-        + (f'<text class="l" x="{40 + i * 150}" y="116">{escape(lines(label)[1])}</text>' if lines(label)[1] else "")
-        for i, (n, label) in enumerate(nums)
-    )
-    x, bar, legend = 660, "", ""
+
+def bar_svg(top, total, t):
+    x, bar = 0, ""
     for i, (name, c) in enumerate(top):
-        w = 300 * c / total
-        bar += f'<rect x="{x:.1f}" y="52" width="{max(w - 2, 2):.1f}" height="14" rx="3" fill="{COLORS[i % len(COLORS)]}"/>'
+        w = 1000 * c / total
+        bar += f'<rect x="{x:.1f}" y="0" width="{max(w - 3, 3):.1f}" height="16" rx="4" fill="{t["text"]}" fill-opacity="{STEPS[i]}"/>'
         x += w
-        ly = 94 + (i // 2) * 20
-        lx = 660 + (i % 2) * 160
-        legend += (
-            f'<circle cx="{lx + 5}" cy="{ly - 4}" r="5" fill="{COLORS[i % len(COLORS)]}"/>'
-            f'<text class="g" x="{lx + 16}" y="{ly}">{escape(name)} {round(100 * c / total)}%</text>'
-        )
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 156" width="1000" height="156" role="img" aria-labelledby="t">
-<title id="t">GitHub numbers for {escape(LOGIN)}: {nums[0][0]} public repositories, {nums[1][0]} contributions in the last year, {nums[2][0]} stars, {nums[3][0]} followers. Languages by repository count.</title>
-<style>.n{{font:700 38px {SERIF};fill:{TEXT}}}.l{{font:400 13px {SANS};fill:{MUTED}}}.g{{font:400 13px {SANS};fill:{MUTED}}}.h{{font:600 13px {SANS};fill:{MUTED}}}</style>
-<rect width="1000" height="156" rx="14" fill="{PANEL}"/><rect x=".5" y=".5" width="999" height="155" rx="13.5" fill="none" stroke="{EDGE}"/>
-{big}
-<text class="h" x="660" y="38">Languages, by number of repositories</text>
-{bar}{legend}
-</svg>
-"""
+    label = ", ".join(f"{n} {round(100 * c / total)}%" for n, c in top)
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 16" width="1000" height="16" role="img" '
+            f'aria-label="Languages by repository count: {escape(label)}">{bar}</svg>')
+
+
+def markdown(u, top, total):
+    stars = sum(r["stargazerCount"] for r in u["repositories"]["nodes"])
+    contrib = u["contributionsCollection"]["contributionCalendar"]["totalContributions"]
+    langs = ", ".join(f"{n} {round(100 * c / total)}%" for n, c in top)
+    rows = [
+        "| Original repositories | Contributions, last year | Stars | Followers |",
+        "|:--:|:--:|:--:|:--:|",
+        f"| **{u['repositories']['totalCount']}** | **{contrib}** | **{stars}** | **{u['followers']['totalCount']}** |",
+        "",
+        '<picture><source media="(prefers-color-scheme: dark)" srcset="assets/langs-dark.svg">'
+        '<img src="assets/langs-light.svg" width="100%" alt="Languages by repository count"></picture>',
+        "",
+        f"<sub>Languages by number of repositories: {langs}.</sub>",
+    ]
+    return NL.join(rows)
 
 
 if __name__ == "__main__":
-    svg = build(fetch())
-    with open(OUT, "w", encoding="utf-8", newline="\n") as f:
-        f.write(svg)
-    print("wrote", os.path.abspath(OUT))
+    u = fetch()
+    top, total = top_langs(u)
+    for name, t in THEMES.items():
+        write(f"langs-{name}.svg", bar_svg(top, total, t))
+    readme = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "README.md")
+    text = open(readme, encoding="utf-8").read()
+    if START in text:
+        block = START + NL + markdown(u, top, total) + NL + END
+        text = re.sub(re.escape(START) + ".*?" + re.escape(END), lambda m: block, text, count=1, flags=re.S)
+        with open(readme, "w", encoding="utf-8", newline=NL) as f:
+            f.write(text)
+    print("updated language bars and README stats block")
