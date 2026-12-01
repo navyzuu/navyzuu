@@ -127,30 +127,27 @@ TAGLINE = {
 
 
 def header(t):
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-labelledby="t d">
-<title id="t">Navyz Abdillah Zikhav</title><desc id="d">I build tools that spot fake links, and web apps people can use. A sample link is scanned and its lookalike domain is flagged.</desc>
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" width="1000" height="250" role="img" aria-labelledby="t d">
+<title id="t">Navyz Abdillah Zikhav</title><desc id="d">A made-up sample link, login.bca-akun.top/verify, is scanned and its lookalike domain is flagged.</desc>
 <defs><linearGradient id="beam" x1="0" x2="1"><stop offset="0" stop-color="{t['accent']}" stop-opacity="0"/><stop offset=".6" stop-color="{t['accent']}" stop-opacity=".35"/><stop offset="1" stop-color="{t['accent']}" stop-opacity="0"/></linearGradient>
-<clipPath id="pill"><rect x="40" y="176" width="920" height="84" rx="14"/></clipPath></defs>
+<clipPath id="pill"><rect x="40" y="128" width="920" height="84" rx="14"/></clipPath></defs>
 <style>{font_face()}
-.name{{font:700 66px {DISPLAY};fill:{t['text']};letter-spacing:-1px}}
-.tag{{font:400 24px {SANS};fill:{t['muted']}}}
-.url{{font:500 36px {MONO};fill:{t['text']}}}
+.name{{font:700 72px {DISPLAY};fill:{t['text']};letter-spacing:-1.2px}}
+.url{{font:500 38px {MONO};fill:{t['text']}}}
 .dim{{fill:{t['muted']}}}
 .bad{{fill:{t['accent']};font-weight:700;animation:flag 2.6s ease-out both}}
 .beam{{animation:sweep 1.9s cubic-bezier(.2,.6,.2,1) .5s both}}
-.verdict{{animation:show .5s ease-out 2.4s both}}.verdict text{{font:600 20px {SANS};fill:{t['accent']}}}
+.verdict{{animation:show .5s ease-out 2.4s both}}.verdict text{{font:600 22px {SANS};fill:{t['accent']}}}
 @keyframes sweep{{from{{transform:translateX(-170px)}}to{{transform:translateX(1000px)}}}}
 @keyframes flag{{0%,60%{{fill:{t['text']}}}100%{{fill:{t['accent']}}}}}
 @keyframes show{{from{{opacity:0}}to{{opacity:1}}}}
 @media (prefers-reduced-motion:reduce){{.bad,.beam,.verdict{{animation:none}}.beam{{display:none}}}}</style>
-<rect width="1000" height="300" rx="16" fill="{t['bg']}"/><rect x=".5" y=".5" width="999" height="299" rx="15.5" fill="none" stroke="{t['line']}"/>
-<text class="name" x="40" y="84">Navyz Abdillah Zikhav</text>
-<text class="tag" x="40" y="128">I build tools that spot fake links, and web apps people can use.</text>
-<rect x="40" y="176" width="920" height="84" rx="14" fill="{t['surface']}" stroke="{t['line']}"/>
-<text class="url" x="68" y="229"><tspan class="dim">https://</tspan><tspan>login.</tspan><tspan class="bad">bca-akun.top</tspan><tspan class="dim">/verify</tspan></text>
-<g clip-path="url(#pill)"><rect class="beam" x="0" y="176" width="170" height="84" fill="url(#beam)"/></g>
-<g class="verdict"><circle cx="752" cy="218" r="6" fill="{t['accent']}"/><text x="768" y="225">lookalike domain</text></g>
-<text x="40" y="162" font-family="{SANS}" font-size="15" fill="{t['muted']}">Sample link, as a detector reads it</text>
+<rect width="1000" height="250" rx="16" fill="{t['bg']}"/><rect x=".5" y=".5" width="999" height="249" rx="15.5" fill="none" stroke="{t['line']}"/>
+<text class="name" x="40" y="90">Navyz Abdillah Zikhav</text>
+<rect x="40" y="128" width="920" height="84" rx="14" fill="{t['surface']}" stroke="{t['line']}"/>
+<text class="url" x="64" y="182"><tspan class="dim">https://</tspan><tspan>login.</tspan><tspan class="bad">bca-akun.top</tspan><tspan class="dim">/verify</tspan></text>
+<g clip-path="url(#pill)"><rect class="beam" x="0" y="128" width="170" height="84" fill="url(#beam)"/></g>
+<g class="verdict"><circle cx="770" cy="170" r="7" fill="{t['accent']}"/><text x="788" y="178">lookalike</text></g>
 </svg>
 """
 
