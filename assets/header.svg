@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" width="1000" height="330" role="img" aria-labelledby="t d">
+<title id="t">Navyz Abdillah Zikhav</title>
+<desc id="d">Security-minded web developer. A sample link is scanned and its lookalike domain is flagged.</desc>
+<defs>
+<radialGradient id="glow" cx="88%" cy="0%" r="70%"><stop offset="0" stop-color="#a78bfa" stop-opacity=".28"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+<linearGradient id="beam" x1="0" x2="1"><stop offset="0" stop-color="#5ce1ff" stop-opacity="0"/><stop offset=".5" stop-color="#5ce1ff" stop-opacity=".55"/><stop offset="1" stop-color="#5ce1ff" stop-opacity="0"/></linearGradient>
+<clipPath id="pill"><rect x="48" y="196" width="904" height="64" rx="14"/></clipPath>
+</defs>
+<style>
+.name{font:700 54px Georgia, 'Iowan Old Style', 'Times New Roman', serif;fill:#f2f4fb;letter-spacing:-.5px}
+.tag{font:400 20px 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;fill:#a3acce}
+.cap{font:400 14px 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;fill:#a3acce}
+.url{font:500 26px Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace;fill:#c9d1ee}
+.dim{fill:#7e88b0}
+.bad{fill:#ff7a7a;font-weight:700;animation:flag 2.6s ease-out both}
+.beam{animation:sweep 1.9s cubic-bezier(.5,0,.3,1) .5s both}
+.verdict{animation:show .5s ease-out 2.4s both}
+.verdict text{font:600 15px 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;fill:#ff7a7a}
+@keyframes sweep{from{transform:translateX(-140px)}to{transform:translateX(1000px)}}
+@keyframes flag{0%,60%{fill:#c9d1ee}100%{fill:#ff7a7a}}
+@keyframes show{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.bad,.beam,.verdict{animation:none}.beam{display:none}}
+</style>
+<rect width="1000" height="330" rx="20" fill="#0c1022"/>
+<rect width="1000" height="330" rx="20" fill="url(#glow)"/>
+<rect x=".5" y=".5" width="999" height="329" rx="19.5" fill="none" stroke="#242c52"/>
+<text class="name" x="48" y="92">Navyz Abdillah Zikhav</text>
+<text class="tag" x="48" y="130">I build tools that spot fake links, and web apps people can use.</text>
+<text class="cap" x="48" y="182">A link as the detector reads it (sample)</text>
+<rect x="48" y="196" width="904" height="64" rx="14" fill="#121830" stroke="#242c52"/>
+<text class="url" x="72" y="238"><tspan class="dim">https://</tspan><tspan>login.</tspan><tspan class="bad">bca-akun.top</tspan><tspan class="dim">/verify</tspan></text>
+<g clip-path="url(#pill)"><rect class="beam" x="0" y="196" width="140" height="64" fill="url(#beam)"/></g>
+<g class="verdict"><circle cx="716" cy="228" r="5" fill="#ff7a7a"/><text x="730" y="233">lookalike domain, flagged</text></g>
+<text class="cap" x="48" y="298">Student at PENS Surabaya. Security and full-stack web.</text>
+</svg>

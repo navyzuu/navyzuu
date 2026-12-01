@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 168" width="1000" height="168" role="img" aria-labelledby="t">
+<title id="t">ttki-phishing-detection: PENS semester 5 research on phishing URL detection. It tests how a random split and a per-domain split change the result, using URL-only features on the PhiUSIIL dataset.</title>
+<style>
+.h{font:700 27px Georgia, 'Iowan Old Style', 'Times New Roman', serif;fill:#f2f4fb}
+.s{font:400 14px 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;fill:#8791b8;text-anchor:end}
+.d{font:400 16px 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;fill:#a3acce}
+.i{font:600 14px 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;fill:#a78bfa}
+</style>
+<rect width="1000" height="168" rx="14" fill="#121830"/>
+<rect x=".5" y=".5" width="999" height="167" rx="13.5" fill="none" stroke="#242c52"/>
+<path d="M0 14a14 14 0 0 1 14-14h2v168h-2a14 14 0 0 1-14-14z" fill="#a78bfa"/>
+<text class="h" x="40" y="46">ttki-phishing-detection</text>
+<text class="s" x="964" y="44">Python, Jupyter</text>
+<text class="d" x="40" y="82">PENS semester 5 research on phishing URL detection. It tests how a random split and a per-domain split</text><text class="d" x="40" y="106">change the result, using URL-only features on the PhiUSIIL dataset.</text>
+<text class="i" x="40" y="144">Research, course project</text>
+</svg>
