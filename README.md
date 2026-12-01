@@ -32,8 +32,7 @@ Ghidra, Wireshark, Burp Suite, Metasploit, Nmap, Hashcat. I use them on CTF chal
 
 ## Activity
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=navyzuu&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5ff&icon_color=c084fc&text_color=a8b2d8" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=navyzuu&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5ff&text_color=a8b2d8" alt="Top languages" />
+<img src="assets/stats.svg" width="100%" alt="GitHub numbers: original repositories, contributions in the last year, total stars, followers, and top languages by repository count" />
 
 ## Connect
 
