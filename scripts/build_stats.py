@@ -42,20 +42,18 @@ def markdown(u, top, total):
     stars = sum(r["stargazerCount"] for r in repos)
     contrib = u["contributionsCollection"]["contributionCalendar"]["totalContributions"]
     langs = ", ".join(f"{n} {round(100 * c / total)}%" for n, c in top)
-    return (
-        "| Original repositories | Contributions, last year | Stars | Followers |
-"
-        "|:--:|:--:|:--:|:--:|
-"
-        f"| **{u['repositories']['totalCount']}** | **{contrib}** | **{stars}** | **{u['followers']['totalCount']}** |
-
-"
+    rows = [
+        "| Original repositories | Contributions, last year | Stars | Followers |",
+        "|:--:|:--:|:--:|:--:|",
+        f"| **{u['repositories']['totalCount']}** | **{contrib}** | **{stars}** | **{u['followers']['totalCount']}** |",
+        "",
         '<picture><source media="(prefers-color-scheme: dark)" srcset="assets/langs-dark.svg">'
-        '<img src="assets/langs-light.svg" width="100%" alt="Languages by repository count"></picture>
-
-'
-        f"<sub>Languages by number of repositories: {langs}.</sub>"
-    )
+        '<img src="assets/langs-light.svg" width="100%" alt="Languages by repository count"></picture>',
+        "",
+        f"<sub>Languages by number of repositories: {langs}.</sub>",
+    ]
+    return "
+".join(rows)
 
 
 def top_langs(u):
