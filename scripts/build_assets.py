@@ -135,13 +135,11 @@ def header(t):
 .name{{font:700 72px {DISPLAY};fill:{t['text']};letter-spacing:-1.2px}}
 .url{{font:500 38px {MONO};fill:{t['text']}}}
 .dim{{fill:{t['muted']}}}
-.bad{{fill:{t['accent']};font-weight:700;animation:flag 2.6s ease-out both}}
+.bad{{fill:{t['accent']};font-weight:700}}
 .beam{{animation:sweep 1.9s cubic-bezier(.2,.6,.2,1) .5s both}}
-.verdict{{animation:show .5s ease-out 2.4s both}}.verdict text{{font:600 22px {SANS};fill:{t['accent']}}}
+.verdict text{{font:600 22px {SANS};fill:{t['accent']}}}
 @keyframes sweep{{from{{transform:translateX(-170px)}}to{{transform:translateX(1000px)}}}}
-@keyframes flag{{0%,60%{{fill:{t['text']}}}100%{{fill:{t['accent']}}}}}
-@keyframes show{{from{{opacity:0}}to{{opacity:1}}}}
-@media (prefers-reduced-motion:reduce){{.bad,.beam,.verdict{{animation:none}}.beam{{display:none}}}}</style>
+@media (prefers-reduced-motion:reduce){{.beam{{display:none}}}}</style>
 <rect width="1000" height="250" rx="16" fill="{t['bg']}"/><rect x=".5" y=".5" width="999" height="249" rx="15.5" fill="none" stroke="{t['line']}"/>
 <text class="name" x="40" y="90">Navyz Abdillah Zikhav</text>
 <rect x="40" y="128" width="920" height="84" rx="14" fill="{t['surface']}" stroke="{t['line']}"/>

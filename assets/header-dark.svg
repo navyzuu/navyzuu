@@ -6,13 +6,11 @@
 .name{font:700 72px 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif;fill:#eef0f7;letter-spacing:-1.2px}
 .url{font:500 38px Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace;fill:#eef0f7}
 .dim{fill:#9aa3c0}
-.bad{fill:#ff6b6b;font-weight:700;animation:flag 2.6s ease-out both}
+.bad{fill:#ff6b6b;font-weight:700}
 .beam{animation:sweep 1.9s cubic-bezier(.2,.6,.2,1) .5s both}
-.verdict{animation:show .5s ease-out 2.4s both}.verdict text{font:600 22px 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;fill:#ff6b6b}
+.verdict text{font:600 22px 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;fill:#ff6b6b}
 @keyframes sweep{from{transform:translateX(-170px)}to{transform:translateX(1000px)}}
-@keyframes flag{0%,60%{fill:#eef0f7}100%{fill:#ff6b6b}}
-@keyframes show{from{opacity:0}to{opacity:1}}
-@media (prefers-reduced-motion:reduce){.bad,.beam,.verdict{animation:none}.beam{display:none}}</style>
+@media (prefers-reduced-motion:reduce){.beam{display:none}}</style>
 <rect width="1000" height="250" rx="16" fill="#0f1220"/><rect x=".5" y=".5" width="999" height="249" rx="15.5" fill="none" stroke="#2b3050"/>
 <text class="name" x="40" y="90">Navyz Abdillah Zikhav</text>
 <rect x="40" y="128" width="920" height="84" rx="14" fill="#171b2e" stroke="#2b3050"/>

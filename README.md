@@ -8,58 +8,79 @@ I build tools that spot fake links, and web apps people can use. Student at PENS
 
 Threats people in Indonesia run into every day: phishing, online-gambling links and USB worms.
 
-<table><tr>
-<td width="34%" valign="top"><a href="https://github.com/navyzuu/phishguard-extension"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/thumb-phishguard-extension-dark.svg"><img src="assets/thumb-phishguard-extension-light.svg" width="100%" alt="Browser window with a flagged shield"></picture></a></td>
-<td valign="top"><h3><a href="https://github.com/navyzuu/phishguard-extension">phishguard-extension</a></h3>
-<p>Spots phishing and Indonesian online-gambling (judol) pages while you browse. The model runs on-device, so the pages you visit stay in your browser.</p>
-<sub>TypeScript, Manifest V3, WebAssembly. Browser extension, MIT.</sub></td>
-</tr></table>
+<a href="https://github.com/navyzuu/phishguard-extension"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/thumb-phishguard-extension-dark.svg"><img src="assets/thumb-phishguard-extension-light.svg" align="left" width="34%" hspace="14" vspace="8" alt="Browser window with a flagged shield"></picture></a>
 
-<table><tr>
-<td width="34%" valign="top"><a href="https://github.com/navyzuu/ttki-phishing-detection"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/thumb-ttki-phishing-detection-dark.svg"><img src="assets/thumb-ttki-phishing-detection-light.svg" width="100%" alt="Two grids of samples: random split and per-domain split"></picture></a></td>
-<td valign="top"><h3><a href="https://github.com/navyzuu/ttki-phishing-detection">ttki-phishing-detection</a></h3>
-<p>PENS semester 5 research on phishing URL detection. It tests how a random split and a per-domain split change the result, using URL-only features on the PhiUSIIL dataset.</p>
-<sub>Python, Jupyter. Course research.</sub></td>
-</tr></table>
+### [phishguard-extension](https://github.com/navyzuu/phishguard-extension)
 
-<table><tr>
-<td width="34%" valign="top"><a href="https://github.com/navyzuu/shortcut-virus-cleaner"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/thumb-shortcut-virus-cleaner-dark.svg"><img src="assets/thumb-shortcut-virus-cleaner-light.svg" width="100%" alt="USB drive with a restored folder and a crossed-out shortcut"></picture></a></td>
-<td valign="top"><h3><a href="https://github.com/navyzuu/shortcut-virus-cleaner">shortcut-virus-cleaner</a></h3>
-<p>Removes Windows shortcut worms, brings hidden USB files back to the drive root, and immunizes the PC against reinfection.</p>
-<sub>PowerShell. MIT, with CI and a security policy.</sub></td>
-</tr></table>
+Spots phishing and Indonesian online-gambling (judol) pages while you browse. The model runs on-device, so the pages you visit stay in your browser.
+
+<sub>TypeScript, Manifest V3, WebAssembly. Browser extension, MIT.</sub>
+
+<br clear="left">
+
+<a href="https://github.com/navyzuu/ttki-phishing-detection"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/thumb-ttki-phishing-detection-dark.svg"><img src="assets/thumb-ttki-phishing-detection-light.svg" align="left" width="34%" hspace="14" vspace="8" alt="Two grids of samples: random split and per-domain split"></picture></a>
+
+### [ttki-phishing-detection](https://github.com/navyzuu/ttki-phishing-detection)
+
+PENS semester 5 research on phishing URL detection. It tests how a random split and a per-domain split change the result, using URL-only features on the PhiUSIIL dataset.
+
+<sub>Python, Jupyter. Course research.</sub>
+
+<br clear="left">
+
+<a href="https://github.com/navyzuu/shortcut-virus-cleaner"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/thumb-shortcut-virus-cleaner-dark.svg"><img src="assets/thumb-shortcut-virus-cleaner-light.svg" align="left" width="34%" hspace="14" vspace="8" alt="USB drive with a restored folder and a crossed-out shortcut"></picture></a>
+
+### [shortcut-virus-cleaner](https://github.com/navyzuu/shortcut-virus-cleaner)
+
+Removes Windows shortcut worms, brings hidden USB files back to the drive root, and immunizes the PC against reinfection.
+
+<sub>PowerShell. MIT, with CI and a security policy.</sub>
+
+<br clear="left">
 
 ## Web apps
 
 Small products, built end to end.
 
-<table><tr>
-<td width="34%" valign="top"><a href="https://snap.napuiss.my.id"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/thumb-SnapConverter-GTAV-dark.svg"><img src="assets/thumb-SnapConverter-GTAV-light.svg" width="100%" alt="Photo split between blocky and smooth halves"></picture></a></td>
-<td valign="top"><h3><a href="https://snap.napuiss.my.id">SnapConverter-GTAV</a></h3>
-<p>Turns GTA V Snapmatic photos into JPEG inside the browser. Nothing is uploaded, and an optional AI model upscales 4x on your own machine.</p>
-<sub>Next.js, ONNX Runtime Web. <a href="https://snap.napuiss.my.id">Live demo</a>, <a href="https://github.com/navyzuu/SnapConverter-GTAV">source</a>, MIT.</sub></td>
-</tr></table>
+<a href="https://snap.napuiss.my.id"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/thumb-SnapConverter-GTAV-dark.svg"><img src="assets/thumb-SnapConverter-GTAV-light.svg" align="left" width="34%" hspace="14" vspace="8" alt="Photo split between blocky and smooth halves"></picture></a>
 
-<table><tr>
-<td width="34%" valign="top"><a href="https://github.com/navyzuu/napuiss-ngopi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/thumb-napuiss-ngopi-dark.svg"><img src="assets/thumb-napuiss-ngopi-light.svg" width="100%" alt="V60 dripper above a glass with a brew timer ring"></picture></a></td>
-<td valign="top"><h3><a href="https://github.com/navyzuu/napuiss-ngopi">napuiss-ngopi</a></h3>
-<p>V60 coffee recipe calculator and brew timer. It installs like an app, works offline, and ships about 15 KB of JavaScript (gzip).</p>
-<sub>Preact, Vite, PWA. Has tests, MIT.</sub></td>
-</tr></table>
+### [SnapConverter-GTAV](https://snap.napuiss.my.id)
 
-<table><tr>
-<td width="34%" valign="top"><a href="https://github.com/navyzuu/masjid-alishlah-sidowungu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/thumb-masjid-alishlah-sidowungu-dark.svg"><img src="assets/thumb-masjid-alishlah-sidowungu-light.svg" width="100%" alt="Mosque arch with a crescent and prayer time bars"></picture></a></td>
-<td valign="top"><h3><a href="https://github.com/navyzuu/masjid-alishlah-sidowungu">masjid-alishlah-sidowungu</a></h3>
-<p>Website for a local mosque: live prayer times, study agenda, cash transparency and a donation flow. The content is demo data.</p>
-<sub>React, Three.js, GSAP. Prototype.</sub></td>
-</tr></table>
+Turns GTA V Snapmatic photos into JPEG inside the browser. Nothing is uploaded, and an optional AI model upscales 4x on your own machine.
 
-<table><tr>
-<td width="34%" valign="top"><a href="https://remove-bg-napuiss.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/thumb-remove-bg-classic-dark.svg"><img src="assets/thumb-remove-bg-classic-light.svg" width="100%" alt="Silhouette cut out of a checkerboard background"></picture></a></td>
-<td valign="top"><h3><a href="https://remove-bg-napuiss.vercel.app">remove-bg-classic</a></h3>
-<p>Removes photo backgrounds and resizes images in the browser, with an optional remove.bg API mode for cleaner cuts.</p>
-<sub>Vanilla JS, Canvas API. <a href="https://remove-bg-napuiss.vercel.app">Live demo</a>, <a href="https://github.com/navyzuu/remove-bg-classic">source</a>, MIT.</sub></td>
-</tr></table>
+<sub>Next.js, ONNX Runtime Web. [Live demo](https://snap.napuiss.my.id), [source](https://github.com/navyzuu/SnapConverter-GTAV), MIT.</sub>
+
+<br clear="left">
+
+<a href="https://github.com/navyzuu/napuiss-ngopi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/thumb-napuiss-ngopi-dark.svg"><img src="assets/thumb-napuiss-ngopi-light.svg" align="left" width="34%" hspace="14" vspace="8" alt="V60 dripper above a glass with a brew timer ring"></picture></a>
+
+### [napuiss-ngopi](https://github.com/navyzuu/napuiss-ngopi)
+
+V60 coffee recipe calculator and brew timer. It installs like an app, works offline, and ships about 15 KB of JavaScript (gzip).
+
+<sub>Preact, Vite, PWA. Has tests, MIT.</sub>
+
+<br clear="left">
+
+<a href="https://github.com/navyzuu/masjid-alishlah-sidowungu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/thumb-masjid-alishlah-sidowungu-dark.svg"><img src="assets/thumb-masjid-alishlah-sidowungu-light.svg" align="left" width="34%" hspace="14" vspace="8" alt="Mosque arch with a crescent and prayer time bars"></picture></a>
+
+### [masjid-alishlah-sidowungu](https://github.com/navyzuu/masjid-alishlah-sidowungu)
+
+Website for a local mosque: live prayer times, study agenda, cash transparency and a donation flow. The content is demo data.
+
+<sub>React, Three.js, GSAP. Prototype.</sub>
+
+<br clear="left">
+
+<a href="https://remove-bg-napuiss.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/thumb-remove-bg-classic-dark.svg"><img src="assets/thumb-remove-bg-classic-light.svg" align="left" width="34%" hspace="14" vspace="8" alt="Silhouette cut out of a checkerboard background"></picture></a>
+
+### [remove-bg-classic](https://remove-bg-napuiss.vercel.app)
+
+Removes photo backgrounds and resizes images in the browser, with an optional remove.bg API mode for cleaner cuts.
+
+<sub>Vanilla JS, Canvas API. [Live demo](https://remove-bg-napuiss.vercel.app), [source](https://github.com/navyzuu/remove-bg-classic), MIT.</sub>
+
+<br clear="left">
 
 ## Stack
 
