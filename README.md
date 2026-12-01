@@ -1,27 +1,86 @@
-<p align="center">
-  <img src="assets/header.svg" width="100%" alt="Navyz Abdillah Zikhav. I build tools that spot fake links, and web apps people can use. Sample link bca-akun.top flagged as a lookalike domain." />
-</p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Navyz Abdillah Zikhav. I build tools that spot fake links, and web apps people can use. A sample link, bca-akun.top, is flagged as a lookalike domain."></picture></p>
 
 ## Security
 
 Threats people in Indonesia run into every day: phishing, online-gambling links and USB worms.
 
-<a href="https://github.com/navyzuu/phishguard-extension"><img src="assets/p-phishguard-extension.svg" width="100%" alt="phishguard-extension: browser extension that detects phishing and online-gambling pages on-device" /></a>
-<a href="https://github.com/navyzuu/ttki-phishing-detection"><img src="assets/p-ttki-phishing-detection.svg" width="100%" alt="ttki-phishing-detection: PENS semester 5 research on phishing URL detection" /></a>
-<a href="https://github.com/navyzuu/shortcut-virus-cleaner"><img src="assets/p-shortcut-virus-cleaner.svg" width="100%" alt="shortcut-virus-cleaner: PowerShell tool that removes shortcut worms from USB drives" /></a>
+<a href="https://github.com/navyzuu/phishguard-extension"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/thumb-phishguard-extension-dark.svg"><img src="assets/thumb-phishguard-extension-light.svg" align="left" width="34%" hspace="12" alt="Browser window with a flagged shield"></picture></a>
+
+### [phishguard-extension](https://github.com/navyzuu/phishguard-extension)
+
+Spots phishing and Indonesian online-gambling (judol) pages while you browse. The model runs on-device, so the pages you visit stay in your browser.
+
+<sub>TypeScript, Manifest V3, WebAssembly. Browser extension, MIT.</sub>
+
+<br clear="left">
+
+<a href="https://github.com/navyzuu/ttki-phishing-detection"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/thumb-ttki-phishing-detection-dark.svg"><img src="assets/thumb-ttki-phishing-detection-light.svg" align="left" width="34%" hspace="12" alt="Two grids of samples: random split and per-domain split"></picture></a>
+
+### [ttki-phishing-detection](https://github.com/navyzuu/ttki-phishing-detection)
+
+PENS semester 5 research on phishing URL detection. It tests how a random split and a per-domain split change the result, using URL-only features on the PhiUSIIL dataset.
+
+<sub>Python, Jupyter. Course research.</sub>
+
+<br clear="left">
+
+<a href="https://github.com/navyzuu/shortcut-virus-cleaner"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/thumb-shortcut-virus-cleaner-dark.svg"><img src="assets/thumb-shortcut-virus-cleaner-light.svg" align="left" width="34%" hspace="12" alt="USB drive with a restored folder and a crossed-out shortcut"></picture></a>
+
+### [shortcut-virus-cleaner](https://github.com/navyzuu/shortcut-virus-cleaner)
+
+Removes Windows shortcut worms, brings hidden USB files back to the drive root, and immunizes the PC against reinfection.
+
+<sub>PowerShell. MIT, with CI and a security policy.</sub>
+
+<br clear="left">
 
 ## Web apps
 
 Small products, built end to end.
 
-<a href="https://snap.napuiss.my.id"><img src="assets/p-snapconverter-gtav.svg" width="100%" alt="SnapConverter-GTAV: GTA V Snapmatic to JPEG in the browser, live demo" /></a>
-<a href="https://github.com/navyzuu/napuiss-ngopi"><img src="assets/p-napuiss-ngopi.svg" width="100%" alt="napuiss-ngopi: V60 coffee calculator and timer, installable PWA" /></a>
-<a href="https://github.com/navyzuu/masjid-alishlah-sidowungu"><img src="assets/p-masjid-alishlah-sidowungu.svg" width="100%" alt="masjid-alishlah-sidowungu: website for a local mosque, demo data" /></a>
-<a href="https://remove-bg-napuiss.vercel.app"><img src="assets/p-remove-bg-classic.svg" width="100%" alt="remove-bg-classic: background remover and image resizer, live demo" /></a>
+<a href="https://snap.napuiss.my.id"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/thumb-SnapConverter-GTAV-dark.svg"><img src="assets/thumb-SnapConverter-GTAV-light.svg" align="left" width="34%" hspace="12" alt="Photo split between blocky and smooth halves"></picture></a>
+
+### [SnapConverter-GTAV](https://snap.napuiss.my.id)
+
+Turns GTA V Snapmatic photos into JPEG inside the browser. Nothing is uploaded, and an optional AI model upscales 4x on your own machine.
+
+<sub>Next.js, ONNX Runtime Web. [Live demo](https://snap.napuiss.my.id), [source](https://github.com/navyzuu/SnapConverter-GTAV), MIT.</sub>
+
+<br clear="left">
+
+<a href="https://github.com/navyzuu/napuiss-ngopi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/thumb-napuiss-ngopi-dark.svg"><img src="assets/thumb-napuiss-ngopi-light.svg" align="left" width="34%" hspace="12" alt="V60 dripper above a glass with a brew timer ring"></picture></a>
+
+### [napuiss-ngopi](https://github.com/navyzuu/napuiss-ngopi)
+
+V60 coffee recipe calculator and brew timer. It installs like an app, works offline, and ships about 15 KB of JavaScript (gzip).
+
+<sub>Preact, Vite, PWA. Has tests, MIT.</sub>
+
+<br clear="left">
+
+<a href="https://github.com/navyzuu/masjid-alishlah-sidowungu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/thumb-masjid-alishlah-sidowungu-dark.svg"><img src="assets/thumb-masjid-alishlah-sidowungu-light.svg" align="left" width="34%" hspace="12" alt="Mosque arch with a crescent and prayer time bars"></picture></a>
+
+### [masjid-alishlah-sidowungu](https://github.com/navyzuu/masjid-alishlah-sidowungu)
+
+Website for a local mosque: live prayer times, study agenda, cash transparency and a donation flow. The content is demo data.
+
+<sub>React, Three.js, GSAP. Prototype.</sub>
+
+<br clear="left">
+
+<a href="https://remove-bg-napuiss.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/thumb-remove-bg-classic-dark.svg"><img src="assets/thumb-remove-bg-classic-light.svg" align="left" width="34%" hspace="12" alt="Silhouette cut out of a checkerboard background"></picture></a>
+
+### [remove-bg-classic](https://remove-bg-napuiss.vercel.app)
+
+Removes photo backgrounds and resizes images in the browser, with an optional remove.bg API mode for cleaner cuts.
+
+<sub>Vanilla JS, Canvas API. [Live demo](https://remove-bg-napuiss.vercel.app), [source](https://github.com/navyzuu/remove-bg-classic), MIT.</sub>
+
+<br clear="left">
 
 ## Stack
 
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,python,powershell,php,docker&theme=dark&perline=9" alt="TypeScript, JavaScript, React, Next.js, Vite, Python, PowerShell, PHP, Docker" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,python,powershell,php,docker&perline=9&theme=dark"><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,python,powershell,php,docker&perline=9&theme=light" alt="TypeScript, JavaScript, React, Next.js, Vite, Python, PowerShell, PHP, Docker"></picture>
 
 <details>
 <summary>Security tools I have used</summary>
@@ -32,7 +91,7 @@ Ghidra, Wireshark, Burp Suite, Metasploit, Nmap, Hashcat. I use them on CTF chal
 
 ## Activity
 
-<img src="assets/stats.svg" width="100%" alt="GitHub numbers: original repositories, contributions in the last year, total stars, followers, and top languages by repository count" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub numbers: original repositories, contributions in the last year, total stars, followers, and top languages by repository count"></picture>
 
 ## Connect
 
@@ -41,6 +100,6 @@ Ghidra, Wireshark, Burp Suite, Metasploit, Nmap, Hashcat. I use them on CTF chal
 [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://www.youtube.com/c/napezzu)
 
 <!-- DAILY_QUOTE:START -->
-> *"First, solve the problem. Then, write the code."*  
-> — **John Johnson**
+> *"The only truly secure system is one that is powered off, cast in concrete, and sealed in a room with armed guards."*  
+> — **Gene Spafford**
 <!-- DAILY_QUOTE:END -->
