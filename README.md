@@ -1,4 +1,4 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Navyz Abdillah Zikhav. I build tools that spot fake links, and web apps people can use. A sample link, bca-akun.top, is flagged as a lookalike domain."></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Navyz Abdillah Zikhav. A made-up sample link, bca-akun.top, is flagged as a lookalike domain."></picture></p>
 
 I build tools that spot fake links, and web apps people can use. Student at PENS Surabaya, working on phishing and malware detection.
 
@@ -82,9 +82,15 @@ Removes photo backgrounds and resizes images in the browser, with an optional re
 
 <br clear="left">
 
+## Now
+
+Reworking [phishguard-extension](https://github.com/navyzuu/phishguard-extension) and evaluating it against the [ttki-phishing-detection](https://github.com/navyzuu/ttki-phishing-detection) study.
+
 ## Stack
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Cvite%2Cpython%2Cpowershell%2Cphp%2Cdocker&perline=9&theme=dark"><img src="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Cvite%2Cpython%2Cpowershell%2Cphp%2Cdocker&perline=9&theme=light" alt="TypeScript, JavaScript, React, Next.js, Vite, Python, PowerShell, PHP, Docker"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpython%2Cpowershell%2Cphp%2Ccs%2Ccpp&perline=8&theme=dark"><img src="https://skillicons.dev/icons?i=ts%2Cjs%2Cpython%2Cpowershell%2Cphp%2Ccs%2Ccpp&perline=8&theme=light" alt="Languages: TypeScript, JavaScript, Python, PowerShell, PHP, C#, C++"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Cnodejs%2Cvite%2Ctailwind%2Cdocker%2Cgit%2Clinux&perline=8&theme=dark"><img src="https://skillicons.dev/icons?i=react%2Cnextjs%2Cnodejs%2Cvite%2Ctailwind%2Cdocker%2Cgit%2Clinux&perline=8&theme=light" alt="Tools: React, Next.js, Node.js, Vite, Tailwind CSS, Docker, Git, Linux"></picture>
 
 <details>
 <summary>Security tools I have used</summary>
@@ -96,13 +102,15 @@ Ghidra, Wireshark, Burp Suite, Metasploit, Nmap, Hashcat. I use them on CTF chal
 ## Activity
 
 <!-- STATS:START -->
-| Original repositories | Contributions, last year | Stars | Followers |
-|:--:|:--:|:--:|:--:|
-| **16** | **3098** | **1** | **17** |
+| Original repos | Contributions, last year | Stars | Followers | Current streak | Longest streak |
+|:--:|:--:|:--:|:--:|:--:|:--:|
+| **16** | **3113** | **1** | **17** | **86 days** | **86 days** |
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/heat-dark.svg"><img src="assets/heat-light.svg" width="100%" alt="Contribution calendar for the last year"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/langs-dark.svg"><img src="assets/langs-light.svg" width="100%" alt="Languages by repository count"></picture>
 
-<sub>Languages by number of repositories: JavaScript 29%, TypeScript 29%, Python 7%, C# 7%, C++ 7%, Other 21%.</sub>
+<sub>Languages by number of repositories: JavaScript 29%, TypeScript 29%, Python 7%, C# 7%, C++ 7%, Other 21%. Calendar: darker squares are busier days.</sub>
 <!-- STATS:END -->
 
 ## Connect
@@ -112,6 +120,6 @@ Ghidra, Wireshark, Burp Suite, Metasploit, Nmap, Hashcat. I use them on CTF chal
 [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://www.youtube.com/c/napezzu)
 
 <!-- DAILY_QUOTE:START -->
-> *"First, solve the problem. Then, write the code."*  
-> — **John Johnson**
+> *"The only truly secure system is one that is powered off, cast in concrete, and sealed in a room with armed guards."*  
+> — **Gene Spafford**
 <!-- DAILY_QUOTE:END -->
