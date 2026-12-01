@@ -18,12 +18,17 @@ jobs:
       - name: Update Daily Quote
         run: python3 scripts/update_quote.py
 
+      - name: Update stats panel
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/build_stats.py
+
       - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
+          git add README.md assets/stats.svg
           if ! git diff --staged --quiet; then
-            git commit -m "docs: update daily quote [skip ci]"
+            git commit -m "docs: update daily quote and stats [skip ci]"
             git push
           fi
