@@ -1,129 +1,77 @@
 <div align="center">
 
-<!-- ═══════════════════ ANIMATED HEADER ═══════════════════ -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=220&section=header&text=Navyz%20Abdillah%20Zikhav&fontSize=42&fontColor=00f5ff&animation=twinkling&fontAlignY=36&desc=⚡%20Full-Stack%20Developer%20%7C%20CyberSecurity%20%7C%20PENS%20Surabaya%2C%20Indonesia%20🇮🇩&descSize=17&descAlignY=58&descColor=c084fc"/>
-
-<!-- ═══════════════════ TYPING ANIMATION ═══════════════════ -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=800&color=00F5FF&center=true&vCenter=true&width=700&height=55&lines=console.log(%22Hello%2C+World!%22)+%F0%9F%91%8B;Full-Stack+Developer+%7C+React+%26+PHP;Computer+Technician+%40+Dede+Computer;Student+at+PENS+Surabaya+%F0%9F%8E%93;Always+building%2C+always+learning+%F0%9F%9A%80;Ask+me+about+React+%26+Anime+Design+%E2%9C%A8" alt="Typing SVG" />
-
-<br/>
-
-<!-- ═══════════════════ BADGES ═══════════════════ -->
-<img src="https://komarev.com/ghpvc/?username=navyzuu&label=Profile+Views&color=00f5ff&style=for-the-badge&labelColor=0d1117" alt="profile views" />
-&nbsp;
-<img src="https://img.shields.io/github/followers/navyzuu?label=Followers&style=for-the-badge&color=c084fc&labelColor=0d1117&logo=github" alt="followers" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=200&section=header&text=Navyz%20Abdillah%20Zikhav&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Security-minded%20web%20developer%20%C2%B7%20PENS%20Surabaya&descAlignY=60&descSize=18" />
 
 </div>
 
-<!-- ═══════════════════ DIVIDER ═══════════════════ -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<div align="center">
-
-## 🛸 `whoami`
-
-</div>
+## whoami
 
 ```ts
 const navyz = {
-  name     : "Navyz Abdillah Zikhav",
-  location : "Surabaya, Indonesia 🇮🇩",
-  education: "PENS — Politeknik Elektronika Negeri Surabaya",
-  role     : "Computer Technician & Manager @ Dede Computer",
-  passion  : ["Full-Stack Development", "Cybersecurity"],
-  interests: ["React", "PHP", "Anime Design", "UI/UX"],
-  contact  : "navyzaz17@gmail.com",
-  status   : "Open to collaborate 🚀",
+  name      : "Navyz Abdillah Zikhav",
+  location  : "Surabaya, Indonesia",
+  education : "PENS - Politeknik Elektronika Negeri Surabaya",
+  role      : "Computer Technician & Manager @ Dede Computer",
+  focus     : ["Cybersecurity (phishing, malware)", "Full-Stack Web"],
+  status    : "Open to collaborate",
 };
 ```
 
-<!-- ═══════════════════ DIVIDER ═══════════════════ -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+## What I build
+
+I work on two things that feed each other: **detecting threats people actually meet in Indonesia** (phishing, online-gambling links, USB shortcut worms) and **shipping web apps that real people use**.
+
+### Security
+
+| Project | What it does | Stack |
+|---|---|---|
+| [phishguard-extension](https://github.com/navyzuu/phishguard-extension) | Browser extension that detects phishing and Indonesian online-gambling (judol) pages in real time, on-device, with a WebAssembly ML model | TypeScript, Manifest V3, WebAssembly |
+| [ttki-phishing-detection](https://github.com/navyzuu/ttki-phishing-detection) | PENS semester-5 research: phishing URL detection on PhiUSIIL, comparing random split vs per-domain split with URL-only features | Python, Jupyter |
+| [shortcut-virus-cleaner](https://github.com/navyzuu/shortcut-virus-cleaner) | PowerShell tool that removes Windows shortcut worms, restores hidden USB files and immunizes the machine. MIT, with CI and a security policy | PowerShell |
+
+### Web apps
+
+| Project | What it does | Links |
+|---|---|---|
+| [napuiss-ngopi](https://github.com/navyzuu/napuiss-ngopi) | V60 coffee recipe calculator and brew timer. Installable PWA, works offline, about 15 KB of JS (gzip), has tests | Preact, Vite |
+| [SnapConverter-GTAV](https://github.com/navyzuu/SnapConverter-GTAV) | Converts GTA V Snapmatic photos to JPEG in the browser, no upload, with optional in-browser AI 4x upscaling | [Live demo](https://snap.napuiss.my.id) |
+| [masjid-alishlah-sidowungu](https://github.com/navyzuu/masjid-alishlah-sidowungu) | Website for a local mosque: live prayer times, study agenda, facilities, and a donation (ZISWAF) flow. Demo data only | React, Three.js, GSAP |
+| [remove-bg-classic](https://github.com/navyzuu/remove-bg-classic) | Background remover and image resizer that runs in the browser | [Live demo](https://remove-bg-napuiss.vercel.app) |
+
+## Stack
+
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,python,powershell,php,docker&theme=dark&perline=9" />
+
+<details>
+<summary>Security tools I have used</summary>
+
+Ghidra, Wireshark, Burp Suite, Metasploit, Nmap, Hashcat. I use them on CTF challenges and lab targets only.
+
+</details>
+
+## Activity
 
 <div align="center">
 
-## ⚡ Tech Stack
-
-### 💻 Development
-<img src="https://skillicons.dev/icons?i=html,css,js,react,php&theme=dark&perline=5" />
-
-### 🔐 Cybersecurity
-<img src="https://skillicons.dev/icons?i=kali,linux,bash,python&theme=dark&perline=4" />
-
-<br/>
-
-![Ghidra](https://img.shields.io/badge/Ghidra-FF0000?style=for-the-badge&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-0E83CD?style=for-the-badge&logoColor=white)
-![Hashcat](https://img.shields.io/badge/Hashcat-000000?style=for-the-badge&logoColor=white)
-
-</div>
-
-<!-- ═══════════════════ DIVIDER ═══════════════════ -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<div align="center">
-
-## 📊 GitHub Stats
-
-<img height="175em" src="https://github-readme-stats.vercel.app/api?username=navyzuu&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=00f5ff&icon_color=c084fc&text_color=a8b2d8"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=navyzuu&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5ff&icon_color=c084fc&text_color=a8b2d8" />
 &nbsp;
-<img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=navyzuu&layout=compact&langs_count=7&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5ff&text_color=a8b2d8"/>
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com/?user=navyzuu&theme=tokyonight-duo&hide_border=true&background=0d1117&stroke=00f5ff&ring=c084fc&fire=c084fc&currStreakLabel=00f5ff&sideLabels=a8b2d8&dates=a8b2d8&sideNums=00f5ff&currStreakNum=c084fc" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=navyzuu&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5ff&text_color=a8b2d8" />
 
 </div>
 
-<!-- ═══════════════════ DIVIDER ═══════════════════ -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<div align="center">
-
-## 🔥 Top Languages
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=navyzuu&layout=donut-vertical&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5ff&text_color=a8b2d8"/>
-
-<br/>
-
-### 🌱 Currently Sharpening
-
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=00f5ff)
-![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Cyber Security](https://img.shields.io/badge/Cyber%20Security-%23FF0000.svg?style=for-the-badge&logo=hackthebox&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-%23000000.svg?style=for-the-badge&logo=nextdotjs&logoColor=white)
-
-</div>
-
-
-<!-- ═══════════════════ DIVIDER ═══════════════════ -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<div align="center">
-
-## 🌐 Connect With Me
+## Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/navyz-abdillah)
-&nbsp;
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/navyzuu)
-&nbsp;
 [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://www.youtube.com/c/napezzu)
-&nbsp;
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:navyzaz17@gmail.com)
 
-<br/>
+<div align="center">
 
 <!-- DAILY_QUOTE:START -->
 > *"The only truly secure system is one that is powered off, cast in concrete, and sealed in a room with armed guards."*  
 > — **Gene Spafford**
 <!-- DAILY_QUOTE:END -->
 
-<br/>
-
-<!-- ═══════════════════ FOOTER WAVE ═══════════════════ -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=30,5,2,2,0&height=130&section=footer&animation=twinkling"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=30,5,2,2,0&height=110&section=footer" />
 
 </div>
