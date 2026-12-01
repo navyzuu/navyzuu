@@ -112,7 +112,7 @@ def markdown(u, top, total):
         '<picture><source media="(prefers-color-scheme: dark)" srcset="assets/langs-dark.svg">'
         '<img src="assets/langs-light.svg" width="100%" alt="Languages by repository count"></picture>',
         "",
-        f"<sub>Languages by number of repositories: {langs}. Calendar: darker squares are busier days.</sub>",
+        f"<sub>Languages by number of repositories: {langs}. Calendar: the stronger the square, the more contributions that day.</sub>",
     ]
     return NL.join(rows)
 

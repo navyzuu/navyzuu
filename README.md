@@ -110,7 +110,7 @@ Ghidra, Wireshark, Burp Suite, Metasploit, Nmap, Hashcat. I use them on CTF chal
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/langs-dark.svg"><img src="assets/langs-light.svg" width="100%" alt="Languages by repository count"></picture>
 
-<sub>Languages by number of repositories: JavaScript 29%, TypeScript 29%, Python 7%, C# 7%, C++ 7%, Other 21%. Calendar: darker squares are busier days.</sub>
+<sub>Languages by number of repositories: JavaScript 29%, TypeScript 29%, Python 7%, C# 7%, C++ 7%, Other 21%. Calendar: the stronger the square, the more contributions that day.</sub>
 <!-- STATS:END -->
 
 ## Connect
