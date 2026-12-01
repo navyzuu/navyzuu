@@ -41,6 +41,6 @@ Ghidra, Wireshark, Burp Suite, Metasploit, Nmap, Hashcat. I use them on CTF chal
 [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://www.youtube.com/c/napezzu)
 
 <!-- DAILY_QUOTE:START -->
-> *"The only truly secure system is one that is powered off, cast in concrete, and sealed in a room with armed guards."*  
-> — **Gene Spafford**
+> *"First, solve the problem. Then, write the code."*  
+> — **John Johnson**
 <!-- DAILY_QUOTE:END -->
