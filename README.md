@@ -104,7 +104,7 @@ Ghidra, Wireshark, Burp Suite, Metasploit, Nmap, Hashcat. I use them on CTF chal
 <!-- STATS:START -->
 | Original repos | Contributions, last year | Stars | Followers | Current streak | Longest streak |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| **16** | **3199** | **1** | **17** | **90 days** | **90 days** |
+| **16** | **3206** | **1** | **17** | **91 days** | **91 days** |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/heat-dark.svg"><img src="assets/heat-light.svg" width="100%" alt="Contribution calendar for the last year"></picture>
 
@@ -120,6 +120,6 @@ Ghidra, Wireshark, Burp Suite, Metasploit, Nmap, Hashcat. I use them on CTF chal
 [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://www.youtube.com/c/napezzu)
 
 <!-- DAILY_QUOTE:START -->
-> *"The best way to predict the future is to invent it."*  
-> — **Alan Kay**
+> *"The most dangerous phrase in the language is: 'We've always done it this way.'"*  
+> — **Grace Hopper**
 <!-- DAILY_QUOTE:END -->
