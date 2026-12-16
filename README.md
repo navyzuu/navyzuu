@@ -104,7 +104,7 @@ Ghidra, Wireshark, Burp Suite, Metasploit, Nmap, Hashcat. I use them on CTF chal
 <!-- STATS:START -->
 | Original repos | Contributions, last year | Stars | Followers | Current streak | Longest streak |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| **16** | **3351** | **1** | **16** | **100 days** | **100 days** |
+| **16** | **3364** | **1** | **16** | **101 days** | **101 days** |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/heat-dark.svg"><img src="assets/heat-light.svg" width="100%" alt="Contribution calendar for the last year"></picture>
 
@@ -120,6 +120,6 @@ Ghidra, Wireshark, Burp Suite, Metasploit, Nmap, Hashcat. I use them on CTF chal
 [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://www.youtube.com/c/napezzu)
 
 <!-- DAILY_QUOTE:START -->
-> *"Hacking is about understanding how rules work and exploring the boundaries."*  
-> — **Anonymous**
+> *"A good programmer is someone who looks both ways before crossing a one-way street."*  
+> — **Doug Linder**
 <!-- DAILY_QUOTE:END -->
