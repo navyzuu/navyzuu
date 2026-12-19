@@ -104,7 +104,7 @@ Ghidra, Wireshark, Burp Suite, Metasploit, Nmap, Hashcat. I use them on CTF chal
 <!-- STATS:START -->
 | Original repos | Contributions, last year | Stars | Followers | Current streak | Longest streak |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| **16** | **3396** | **1** | **16** | **103 days** | **103 days** |
+| **16** | **3410** | **1** | **16** | **104 days** | **104 days** |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/heat-dark.svg"><img src="assets/heat-light.svg" width="100%" alt="Contribution calendar for the last year"></picture>
 
@@ -120,6 +120,6 @@ Ghidra, Wireshark, Burp Suite, Metasploit, Nmap, Hashcat. I use them on CTF chal
 [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://www.youtube.com/c/napezzu)
 
 <!-- DAILY_QUOTE:START -->
-> *"Talk is cheap. Show me the code."*  
-> — **Linus Torvalds**
+> *"Security is not a product, but a process."*  
+> — **Bruce Schneier**
 <!-- DAILY_QUOTE:END -->
