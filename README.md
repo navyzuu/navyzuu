@@ -104,7 +104,7 @@ Ghidra, Wireshark, Burp Suite, Metasploit, Nmap, Hashcat. I use them on CTF chal
 <!-- STATS:START -->
 | Original repos | Contributions, last year | Stars | Followers | Current streak | Longest streak |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| **16** | **3541** | **1** | **16** | **115 days** | **115 days** |
+| **16** | **3549** | **2** | **16** | **116 days** | **116 days** |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/heat-dark.svg"><img src="assets/heat-light.svg" width="100%" alt="Contribution calendar for the last year"></picture>
 
@@ -120,6 +120,6 @@ Ghidra, Wireshark, Burp Suite, Metasploit, Nmap, Hashcat. I use them on CTF chal
 [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://www.youtube.com/c/napezzu)
 
 <!-- DAILY_QUOTE:START -->
-> *"Complexity is the enemy of security."*  
-> — **Gary McGraw**
+> *"Premature optimization is the root of all evil."*  
+> — **Donald Knuth**
 <!-- DAILY_QUOTE:END -->
